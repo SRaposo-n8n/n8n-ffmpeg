@@ -5,7 +5,6 @@ FROM n8nio/n8n
 USER root
 
 # Update package lists and install ffmpeg
-RUN apt-get update && apt-get install -y ffmpeg
-
+RUN apk update && apk add ffmpeg
 # Switch back to the standard, non-root user
 USER node
